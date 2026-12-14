@@ -5,7 +5,7 @@ export default function QueryBuilder(): ReactNode {
 
     return (
         <iframe
-            src="http://www.isislab.it:12280/kgsum-graphdb"
+            src="http://cloud.isislab.it:12280/kgsum-graphdb"
             className="grow"
         />
     );
